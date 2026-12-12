@@ -1,9 +1,9 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2026-12-11T09:22:29.763719Z",
-    "sourceLastModified": "2026-12-10T15:00:21Z",
-    "sourceETag": "\"{1A1CDC3E-FDB8-41B0-8591-D30A37D5C5D2},3090\"",
+    "generatedAt": "2026-12-12T02:44:51.704060Z",
+    "sourceLastModified": "2026-12-11T21:57:14Z",
+    "sourceETag": "\"{1A1CDC3E-FDB8-41B0-8591-D30A37D5C5D2},3138\"",
     "sourceName": "INVENTARIO FIAS INSTITUCIONAL VFD.xlsx",
     "assetCount": 439,
     "mode": "synchronized-json-local-media",
@@ -5184,7 +5184,7 @@
       "modelo": "OPERATIVA",
       "serie": "N/A",
       "custodio": "DISPONIBLE",
-      "institucion": "FIAS",
+      "institucion": "REM",
       "ubicacion": "PISO 8B",
       "asegurado": "SI",
       "inicio_seguro": "2026-01-01",
@@ -13036,7 +13036,7 @@
       "vida_util": 10,
       "fecha_baja": null,
       "motivo_baja": null,
-      "observaciones": "REGULAR",
+      "observaciones": "dar de baja",
       "foto_url": "./assets/bienes/FIAS.21.01.217.webp",
       "foto_version": "83ed42c55d653b",
       "documentos": [
@@ -13058,7 +13058,13 @@
           "url": "./assets/bienes/FIAS.21.01.217.webp"
         }
       ],
-      "estados_especiales": []
+      "estados_especiales": [
+        {
+          "codigo": "PROCESO_BAJA",
+          "etiqueta": "Proceso de baja",
+          "nivel": "advertencia"
+        }
+      ]
     },
     {
       "codigo": "FIAS.21.01.218",
